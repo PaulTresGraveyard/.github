@@ -1,0 +1,1 @@
+The whole point of this organization is to store repositories which will no longer be updated, but may still be useful. Seeing as archiving repos does not actually hide them from a cursory search, this seems like the best workaround.
